@@ -1,6 +1,7 @@
-load("@ofiuco//python:poetry.bzl", "poetry_update")
+load("@ofiuco//python:poetry.bzl", "poetry_lock")
+load("@rules_python//python:defs.bzl", "py_binary")
 
-poetry_update(
+poetry_lock(
     name = "update_lock",
     lock = "poetry.lock",
     toml = "pyproject.toml",
